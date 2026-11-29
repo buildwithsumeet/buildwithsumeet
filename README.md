@@ -4,7 +4,7 @@
 
 **Microsoft Certified Azure Administrator (AZ-104) | AWS Certified Solutions Architect – Associate (SAA-C03)**
 
-Software Engineer with 3+ years of corporate engineering experience in software development, cloud infrastructure, DevOps automation, and production deployments. Experienced in building, deploying, and maintaining scalable applications across **Microsoft Azure and AWS**.
+Cloud Engineer with 3+ years of corporate engineering experience in software development, cloud infrastructure, DevOps automation, and production deployments. Experienced in building, deploying, and maintaining scalable applications across **Microsoft Azure and AWS**.
 
 Passionate about cloud architecture, infrastructure automation, containerization, CI/CD, system reliability, security, and cost optimization — bridging application development and cloud operations.
 
