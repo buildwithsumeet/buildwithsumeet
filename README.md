@@ -1,19 +1,33 @@
 # Hi, I'm Sumeet Singh 👋
 
-### Cloud Engineer | DevOps Engineer | Full Stack Developer
+### ☁️ Multi-Cloud Engineer | Azure & AWS | DevOps | Cloud Infrastructure
 
-I'm a software engineer with **3+ years of corporate engineering experience** and hands-on experience in full-stack development, cloud infrastructure, DevOps automation, and production deployments.
+**Microsoft Certified Azure Administrator (AZ-104) | AWS Certified Solutions Architect – Associate (SAA-C03)**
 
-I enjoy building scalable applications, automating deployment workflows, troubleshooting production issues, and improving application performance, reliability, and security.
+Software Engineer with 3+ years of corporate engineering experience in software development, cloud infrastructure, DevOps automation, and production deployments. Experienced in building, deploying, and maintaining scalable applications across **Microsoft Azure and AWS**.
 
-- ☁️ Exploring **Microsoft Azure, AWS, Cloud Architecture & DevOps**
-- 🐳 Working with **Docker, Kubernetes, Jenkins & CI/CD**
-- 🏗️ Infrastructure as Code using **Terraform**
-- 💻 Building applications with **React, Node.js & Express.js**
-- 🐧 Linux administration, Nginx, networking & production troubleshooting
-- 🔐 Interested in cloud security, secure coding & DevSecOps
-- 🚀 Focused on automation, monitoring, reliability & cloud cost optimization
-- 🌐 Portfolio: **[buildwithsumeet.space](https://buildwithsumeet.space)**
+Passionate about cloud architecture, infrastructure automation, containerization, CI/CD, system reliability, security, and cost optimization — bridging application development and cloud operations.
+
+- ☁️ **Multi-Cloud:** Microsoft Azure & AWS
+- 🏅 **Certifications:** AZ-104 & AWS SAA-C03
+- ⚙️ **DevOps:** Jenkins, CI/CD, Git, GitHub
+- 🐳 **Containers:** Docker, Kubernetes, AKS, ECS, Fargate
+- 🏗️ **Infrastructure as Code:** Terraform
+- 🖥️ **Cloud Infrastructure:** Azure VMs, AWS EC2, networking, load balancing
+- 🔐 **Cloud Security:** IAM, RBAC, NSGs, security best practices
+- 📊 **Monitoring:** Azure Monitor, CloudWatch, Prometheus, Grafana
+- 💻 **Full Stack:** React, Next.js, Node.js, Express.js
+- 🐧 **System Administration:** Linux, Nginx, Bash, networking & troubleshooting
+- 🚀 **Focus:** Cloud automation, scalability, reliability & cost optimization
+
+🌐 Portfolio: **[buildwithsumeet.space](https://buildwithsumeet.space)**
+
+---
+
+## 🏅 Certifications
+
+- Microsoft Azure Administrator Associate — **AZ-104**
+- AWS Certified Solutions Architect – Associate — **SAA-C03**
 
 ---
 
@@ -28,9 +42,9 @@ I enjoy building scalable applications, automating deployment workflows, trouble
 
 ## 💻 Tech Stack
 
-### ☁️ Cloud Platforms & Infrastructure
+### ☁️ Multi-Cloud Platforms & Infrastructure
 
-![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
 
@@ -69,10 +83,18 @@ I enjoy building scalable applications, automating deployment workflows, trouble
 ### 🗄️ Databases & Tools
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![DocumentDB](https://img.shields.io/badge/Amazon_DocumentDB-4053D6?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
+### 📊 Monitoring & Observability
+
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![CloudWatch](https://img.shields.io/badge/Amazon_CloudWatch-FF4F8B?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Azure Monitor](https://img.shields.io/badge/Azure_Monitor-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
 ---
 
@@ -80,34 +102,40 @@ I enjoy building scalable applications, automating deployment workflows, trouble
 
 ### 1. DOXEZ — Healthcare SaaS Platform
 
-A healthcare CRM and surgical-workflow platform.
+Healthcare CRM and surgical workflow management platform with production cloud infrastructure.
 
-- Production cloud infrastructure and application deployment.
-- Docker-based services, AWS networking and load balancing.
-- Amazon DocumentDB, Amazon ECR, ECS Fargate and IAM.
+- Production application deployment and cloud infrastructure management.
+- Dockerized services and container-based deployment.
+- AWS ECS Fargate, ECR, IAM and networking.
+- Application load balancing and cloud infrastructure configuration.
+- Amazon DocumentDB and Redis integration.
 - CloudWatch monitoring, health checks and production troubleshooting.
-- Backend APIs, RBAC, OTP verification, payment integrations and Redis.
+- Backend APIs, RBAC, OTP verification and payment workflows.
 
 ### 2. OPHE — Healthcare Services Platform
 
-A healthcare services platform with cloud infrastructure and automated deployments.
+Healthcare platform with application development, Azure infrastructure and deployment automation.
 
-- Full-stack application development and deployment.
-- Microsoft Azure infrastructure provisioning using Terraform.
+- Full-stack development and production deployment.
+- Azure infrastructure provisioning using Terraform.
 - Azure networking, NSGs and application/database tier isolation.
-- Docker, Azure Kubernetes Service (AKS) and Jenkins CI/CD workflows.
-- Cloud deployment, troubleshooting and infrastructure management.
+- Docker containerization and Kubernetes deployment.
+- Azure Kubernetes Service (AKS) infrastructure.
+- Jenkins CI/CD automation.
+- Infrastructure troubleshooting and cloud operations.
 
-### 3. Cloud-Native DevOps Project
+### 3. Multi-Cloud & Cloud-Native DevOps Lab
 
-A practical project focused on deployment automation and cloud operations.
+Hands-on implementation of cloud-native infrastructure, automation and deployment workflows across cloud platforms.
 
-- Containerize frontend and backend services using Docker.
-- Automate builds and deployments using Jenkins pipelines.
-- Configure Nginx reverse proxy, SSL/TLS and health checks.
-- Deploy applications to Kubernetes.
+- Deploy cloud infrastructure across Azure and AWS.
 - Provision infrastructure using Terraform.
-- Explore monitoring, security and cloud cost optimization.
+- Build CI/CD pipelines using Jenkins.
+- Containerize applications with Docker.
+- Orchestrate workloads using Kubernetes.
+- Configure Nginx reverse proxy and SSL/TLS.
+- Implement monitoring using Prometheus and Grafana.
+- Practice cloud security, high availability and cost optimization.
 
 ---
 
@@ -123,27 +151,31 @@ A practical project focused on deployment automation and cloud operations.
 
 ## 🎯 Currently Learning & Improving
 
-- Microsoft Azure administration and cloud architecture
-- Azure DevOps and CI/CD pipelines
-- Docker, Kubernetes and Terraform
-- Linux administration and networking
-- Cloud monitoring, security and cost optimization
-- DevSecOps and production reliability
+- Azure cloud administration and architecture.
+- AWS cloud architecture and infrastructure services.
+- Multi-cloud infrastructure and operations.
+- Terraform modules and infrastructure automation.
+- Kubernetes, AKS and container orchestration.
+- Jenkins pipelines and CI/CD automation.
+- Cloud security, monitoring and observability.
+- Reliability engineering and cost optimization.
 
 ---
 
 ## 🤝 Open to Opportunities
 
-I'm interested in opportunities involving **Azure Cloud, DevOps Engineering, Cloud Infrastructure, Platform Engineering and Full Stack Development**.
+Interested in roles involving:
 
-If you're building something interesting or would like to collaborate, feel free to connect!
+**Multi-Cloud Engineering | Azure Cloud | AWS | DevOps Engineering | Cloud Infrastructure | Platform Engineering | Site Reliability Engineering**
 
-🌐 **Portfolio:** [https://buildwithsumeet.space](https://buildwithsumeet.space)
+I'm passionate about building reliable cloud infrastructure, automating engineering workflows, solving production challenges and continuously improving scalable systems.
 
-💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/buildwithsumeet)
+🌐 **Portfolio:** [buildwithsumeet.space](https://buildwithsumeet.space)  
+💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/buildwithsumeet)  
+📧 **Email:** [Contact me](mailto:mr.sumeet8114@gmail.com)
 
 ---
 
-⭐ *Building, automating, learning, and improving one deployment at a time.*
+⭐ *Building, automating, securing, and scaling — one deployment at a time.*
 
 ![Profile Views](https://komarev.com/ghpvc/?username=buildwithsumeet&label=Profile%20Views&color=0e75b6&style=flat)
