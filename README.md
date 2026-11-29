@@ -6,7 +6,7 @@ I'm a software engineer with **3+ years of corporate engineering experience** an
 
 I enjoy building scalable applications, automating deployment workflows, troubleshooting production issues, and improving application performance, reliability, and security.
 
-- ☁️ Exploring **Microsoft Azure, Cloud Architecture & DevOps**
+- ☁️ Exploring **Microsoft Azure, AWS, Cloud Architecture & DevOps**
 - 🐳 Working with **Docker, Kubernetes, Jenkins & CI/CD**
 - 🏗️ Infrastructure as Code using **Terraform**
 - 💻 Building applications with **React, Node.js & Express.js**
