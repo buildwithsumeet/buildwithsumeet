@@ -2,7 +2,7 @@
 
 ### Cloud Engineer | DevOps Engineer | Full Stack Developer
 
-I'm a software engineer with **2+ years of corporate engineering experience** and hands-on experience in full-stack development, cloud infrastructure, DevOps automation, and production deployments.
+I'm a software engineer with **3+ years of corporate engineering experience** and hands-on experience in full-stack development, cloud infrastructure, DevOps automation, and production deployments.
 
 I enjoy building scalable applications, automating deployment workflows, troubleshooting production issues, and improving application performance, reliability, and security.
 
